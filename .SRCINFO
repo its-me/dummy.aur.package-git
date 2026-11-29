@@ -1,6 +1,6 @@
 pkgbase = package-git
 	pkgdesc = Dummy package used to exercise the aur-workflow CI/publish pipeline (tracks git commits)
-	pkgver = v0.4.1.r1.g0bc7fa9
+	pkgver = v0.4.4.r1.g4bdab5f
 	pkgrel = 1
 	url = https://github.com/its-me/dummy.releases
 	arch = any
